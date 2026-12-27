@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Coil Crush</title>
+<meta name="description" content="Roll a giant steel coil down a mega ramp and flatten every car in your way.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="A steel roll on a giant ramp full of cars. Drag, or use the arrow keys, to steer."></canvas>
+<div id="streak"></div>
+<p id="lv" hidden></p>
+<p id="coins" hidden><i class="coin"></i><span id="purse">0</span></p>
+<p id="tons" hidden><b><span id="tn">12</span> tons</b><span id="tb"></span><span id="cb"></span></p>
+<p id="logo" hidden><span>Coil</span><span>Crush</span></p>
+<p id="cheer" aria-live="polite"></p>
+<div id="home" hidden><p id="hint"></p><i id="swipe" aria-hidden="true"></i><nav><button id="rolls" class="btn yellow pick">Rolls</button><span><button id="heavy" class="btn ad" hidden></button></span><button id="levels" class="btn yellow pick">Levels</button></nav><div id="ups"></div></div>
+<section id="sheet" role="dialog" aria-label="Panel" hidden></section>
+<div id="party" aria-hidden="true"></div>
+<div id="fade"></div>
+<script src="engine.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
