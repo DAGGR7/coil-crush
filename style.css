@@ -41,6 +41,7 @@ button:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
 /* start screen */
 #home { position: fixed; left: 0; right: 0; bottom: 0; pointer-events: none; } #home button { pointer-events: auto; }
 #hint { padding: 0 20px 4px; text-align: center; font-size: clamp(24px, 6vmin, 32px); line-height: 1.08; transition: opacity .25s; text-wrap: balance; } #hint small { display: block; font-size: 18px; margin-top: 5px; }
+#tune { position: fixed; top: calc(var(--t) + 48px); right: var(--r); width: 44px; height: 44px; padding: 0; display: grid; place-items: center; border-radius: 50%; } #tune svg { width: 26px; height: 26px; } #tune[aria-pressed=false] { --c: #6b70c4; --d: #454a94; }
 #home nav { display: grid; grid-template-columns: 78px minmax(0, 1fr) 78px; align-items: end; gap: 12px; padding: 0 var(--r) 15px var(--l); max-width: 640px; margin: 0 auto; }
 #home nav > .pick { position: relative; height: 78px; display: grid; justify-items: center; align-content: center; gap: 1px; font-size: 18px; } .pick svg { width: 40px; height: 40px; } #home nav span { justify-self: center; } #home nav .ad { height: 64px; font-size: 19px; line-height: 1.05; text-align: left; padding: 0 16px; } #home nav .ad:disabled { text-align: center; }
 .pick .new { position: absolute; right: -9px; top: -10px; width: 26px; height: 26px; border-radius: 50%; border: 3px solid var(--ink); background: #ff2f4e; animation: nudge 1s infinite; } .new::after { content: '!'; position: absolute; inset: 0; font-size: 17px; line-height: 20px; text-align: center; -webkit-text-stroke: 0; }
