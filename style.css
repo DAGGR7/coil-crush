@@ -35,7 +35,7 @@ button:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
 #logo { position: fixed; left: 0; right: 0; top: calc(var(--t) + 48px); text-align: center; pointer-events: none; font-size: clamp(60px, 21vmin, 96px); line-height: .82; transform: rotate(-4deg); animation: drop .6s cubic-bezier(.3, 1.6, .5, 1) both; } #logo span { display: block; color: var(--sun); } #logo span + span { color: #fff; margin-left: .35em; } @keyframes drop { from { transform: translateY(-160%) rotate(8deg); } }
 
 /* shouts */
-#cheer { position: fixed; left: 0; right: 0; top: 19%; text-align: center; font-size: clamp(44px, 14vmin, 104px); line-height: .95; opacity: 0; padding: 0 14px; pointer-events: none; color: var(--sun); text-wrap: balance; } #cheer.bad { color: #ff7a5c; } #cheer.mult { color: #fff; } #cheer.go { animation: stamp 1.1s both; }
+#cheer { position: fixed; left: 0; right: 0; top: 19%; text-align: center; font-size: clamp(44px, 14vmin, 104px); line-height: .95; opacity: 0; padding: 0 14px; pointer-events: none; color: var(--sun); text-wrap: balance; } #cheer.long { font-size: min(50px, 12vw); } #cheer.bad { color: #ff7a5c; } #cheer.mult { color: #fff; } #cheer.go { animation: stamp 1.1s both; }
 @keyframes stamp { 0% { opacity: 0; transform: scale(.2) rotate(9deg); } 13% { opacity: 1; transform: scale(1.22) rotate(-7deg); } 22% { transform: scale(.93) rotate(-3deg); } 30%, 74% { opacity: 1; transform: scale(1) rotate(-4deg); } 100% { opacity: 0; transform: scale(.7) translateY(-40px) rotate(-4deg); } }
 
 /* start screen */
